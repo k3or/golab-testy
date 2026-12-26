@@ -1,0 +1,9 @@
+# Gołąb nad miastem: wersje testowe
+
+Dwie gry na Androida sterowane przechyłem telefonu: „Gołąb nad Rynkiem” (Kraków) i „Gołąb nad Odrą” (Wrocław).
+
+- **Pobieranie i instalacja:** https://k3or.github.io/golab-testy/
+- **Błędy i uwagi:** zakładka [Issues](https://github.com/k3or/golab-testy/issues), najlepiej z modelem telefonu i zrzutem ekranu.
+- **Polityka prywatności:** https://k3or.github.io/golab-testy/polityka.html
+
+To repozytorium zawiera stronę i gotowe pliki gier, bez kodu źródłowego.
